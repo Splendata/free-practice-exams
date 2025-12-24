@@ -93,7 +93,6 @@ New free PDFs are added regularly!
 
 - 🌐 [CertifHub.com](https://certifhub.com)
 - 💼 [LinkedIn](https://linkedin.com/company/certifhub)
-- 🐦 [Twitter](https://twitter.com/certifhub)
 
 ---
 
